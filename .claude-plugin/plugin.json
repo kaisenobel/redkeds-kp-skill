@@ -3,5 +3,5 @@
   "version": "1.0.0",
   "description": "Коммерческие предложения и сметы в форме REDKEDS",
   "author": { "name": "REDKEDS" },
-  "license": "UNLICENSED"
+  "license": "MIT"
 }
