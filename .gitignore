@@ -1,0 +1,9 @@
+# Ставки, цены, контакты и ссылки на внутренние папки в репозиторий не попадают
+skills/redkeds-kp/local/*
+!skills/redkeds-kp/local/README.md
+!skills/redkeds-kp/local/settings.example.json
+*.xlsx
+*.html
+__pycache__/
+.DS_Store
+dist/
