@@ -1,0 +1,12 @@
+{
+  "name": "redkeds",
+  "owner": { "name": "REDKEDS" },
+  "metadata": { "description": "Навыки агентства REDKEDS для Claude" },
+  "plugins": [
+    {
+      "name": "redkeds-kp",
+      "source": "./",
+      "description": "Коммерческие предложения и сметы в форме REDKEDS"
+    }
+  ]
+}
