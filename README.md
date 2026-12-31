@@ -24,10 +24,10 @@ skills/redkeds-kp/
 
 ## Установка
 
-**Claude Code.** Замените `OWNER/REPO` на адрес репозитория:
+**Claude Code.** 
 
 ```bash
-claude plugin marketplace add OWNER/REPO
+claude plugin marketplace add kaisenobel/redkeds-kp-skill
 claude plugin install redkeds-kp@redkeds
 ```
 
